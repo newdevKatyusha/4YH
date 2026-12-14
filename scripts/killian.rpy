@@ -2,7 +2,12 @@ label anime_route_jinus(month, date):
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_Month1_"
     $ clubregular1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Regular 1/Killian Month 1/ClubRegular1_Killian_Month1_"
     $ clubregular2_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Regular 2/Killian Month 1/ClubRegular2_Killian_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 1/" + player_voice_prefix + "_Killian_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 1/" + player_voice_prefix + "_Killian_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 1)
     scene bg dorm_common_noon with fade
@@ -177,7 +182,12 @@ label anime_route_dallinus(month, date):
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_Month2_"
     $ clubregular1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Regular 1/Killian Month 2/ClubRegular1_Killian_Month2_"
     $ clubregular2_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Regular 2/Killian Month 2/ClubRegular2_Killian_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 2/" + player_voice_prefix + "_Killian_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 2/" + player_voice_prefix + "_Killian_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 19)
     scene bg classroom_anime_afternoon with fade
@@ -329,7 +339,12 @@ label anime_route_dallinus(month, date):
 
 label anime_route_vanus(month, date):
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_Month3_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 3/" + player_voice_prefix + "_Killian_Month3_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 3/" + player_voice_prefix + "_Killian_Month3_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 3")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Vanus", 15)
     scene bg classroom_anime_afternoon with fade
@@ -419,7 +434,12 @@ label anime_route_vanus(month, date):
 label anime_route_dyalt(month, date):
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_Month4_"
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Killians Route/Month 4/Naomi_Killian_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 4/" + player_voice_prefix + "_Killian_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 4/" + player_voice_prefix + "_Killian_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 26)
     scene bg maincastle with fade
@@ -599,7 +619,12 @@ label anime_route_dyalt(month, date):
 
 label anime_route_neralt(month, date):
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 5/" + player_voice_prefix + "_Killian_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 5/" + player_voice_prefix + "_Killian_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 16)
     scene bg classroom_anime_afternoon with fade
@@ -742,7 +767,12 @@ label anime_route_exalt(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Killian/Month6/Reina_Killian_Month6_"
     $ sue_vl_prefix = "audio/voices/Love Interests/Sue/Killian/SueDaengQan_Killian/SueDaengQan_Killian_"
     $ phillip_vl_prefix = "audio/voices/Supporting-Extra/Phillip/Killian/Phillip_Killian_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 6/" + player_voice_prefix + "_Killian_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 6/" + player_voice_prefix + "_Killian_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 22)
     scene bg maincastle with fade
@@ -951,7 +981,12 @@ label anime_route_elvera(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Killians Route/Killian/Elio_Killian_EoE_"
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Killian/Month 7/Reina_Killian_Month7_"
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Killians Route/Month 7/Naomi_Killian_Month7_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 7/" + player_voice_prefix + "_Killian_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 7/" + player_voice_prefix + "_Killian_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Elvera", 18)
     scene bg maincastle with fade
@@ -1444,7 +1479,12 @@ label anime_route_elvera(month, date):
 
 label anime_route_verabris(month, date):
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 8/" + player_voice_prefix + "_Killian_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Month 8/" + player_voice_prefix + "_Killian_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 9)
     scene bg classroom_anime_afternoon with fade
@@ -1556,7 +1596,12 @@ label anime_route_verabris(month, date):
 
 label anime_route_overa(month, date):
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_Month9_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Epilogue/" + player_voice_prefix + "_Killian_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Epilogue/" + player_voice_prefix + "_Killian_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 24)
     scene bg maincastle with fade
@@ -1783,7 +1828,12 @@ label anime_route_overa_romance_reject:
 
 label anime_route_overa_platonic:
     $ killian_vl_prefix = "audio/voices/Love Interests/Killian/Killan_Own_PlatonicReaction_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Epilogue/" + player_voice_prefix + "_Killian_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Killian/Epilogue/" + player_voice_prefix + "_Killian_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Killian", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     #$ killian_platonic = True
 
