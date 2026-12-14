@@ -447,6 +447,11 @@ screen main_menu():
     ## contents of the main menu are in the navigation screen.
     use navigation
 
+    frame:
+        background Transform("gui/4YH_Logo.webp", zoom=0.6)
+        xysize (617, 299)
+        xalign 0.35
+
     if gui.show_name:
 
         vbox:

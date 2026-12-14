@@ -1,13 +1,20 @@
 label archery_route_jinus(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Jinus/Elio_Own_Month1_"
     $ clubmember1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Member 1/Elio Month 1/ClubMember1_Elio_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 1/" + player_voice_prefix + "_Elio_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 1/" + player_voice_prefix + "_Elio_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 1/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 8)
     scene bg wright_field_afternoon with fade
     play music hatchling14 fadein 1.0
 
     $ renpy.notify("Elio - The Arrowhead\nToleday, Jinus 8th, 1027 RD")
+    python:
+        print(alexis_vl_prefix)
 
     "Once upon a time, I thought I liked archery, but now - leg muscles burning and chest on fire - I'm starting to reconsider."
     "At this point, I'm genuinely concerned if my perception of archery has been wrong my entire life, because in all my lessons, I don't remember having to run laps."
@@ -104,7 +111,12 @@ label archery_route_jinus(month, date):
 
 label archery_route_dallinus(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Dallinus/Elio_Own_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 2/" + player_voice_prefix + "_Elio_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 2/" + player_voice_prefix + "_Elio_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 2/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 15)
     scene bg wilson_salon_afternoon with fade
@@ -278,7 +290,12 @@ label archery_route_dallinus(month, date):
 label archery_route_vanus(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Vanus/Elio_Own_Month3_"
     $ clubmember1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Member 1/Elio Month 3/ClubMember1_Elio_Month3_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 3/" + player_voice_prefix + "_Elio_Month3_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 3/" + player_voice_prefix + "_Elio_Month3_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 3")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 3/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Vanus", 28)
     scene bg wright_field_afternoon with fade
@@ -396,7 +413,12 @@ label archery_route_vanus(month, date):
 label archery_route_dyalt(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Dyalt/Elio_Own_Month4_"
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Elio/Val_Elio_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 4/" + player_voice_prefix + "_Elio_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 4/" + player_voice_prefix + "_Elio_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 4/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 19)
     scene bg weaver_library_afternoon with fade
@@ -549,7 +571,12 @@ label archery_route_dyalt(month, date):
 
 label archery_route_neralt(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Neralt/Elio_Own_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 5/" + player_voice_prefix + "_Elio_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 5/" + player_voice_prefix + "_Elio_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 5/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 15)
     scene bg wilson_salon_afternoon with fade
@@ -800,7 +827,12 @@ label archery_route_neralt(month, date):
 
 label archery_route_exalt(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Exalt/Elio_Own_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 6/" + player_voice_prefix + "_Elio_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 6/" + player_voice_prefix + "_Elio_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 6/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 22)
     scene bg wright_field_night with fade
@@ -986,7 +1018,12 @@ label archery_route_exalt(month, date):
 
 label archery_route_elvera(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Elvera/Elio_Own_Month7_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 7/" + player_voice_prefix + "_Elio_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 7/" + player_voice_prefix + "_Elio_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 7/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Elvera", 30)
     scene bg wright_field_night with fade
@@ -1172,7 +1209,12 @@ label archery_route_elvera(month, date):
 label archery_route_verabris(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Verabris/Elio_Own_Month8_"
     $ noble_lady_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Noble Lady/NobleLady_Elio_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 8/" + player_voice_prefix + "_Elio_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 8/" + player_voice_prefix + "_Elio_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Month 8/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 8)
     scene bg chapel_day with fade
@@ -1348,7 +1390,12 @@ label archery_route_verabris(month, date):
 
 label archery_route_overa(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Elio Epilogue/Elio_Own_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 24)
     scene bg wright_field_noon with fade
@@ -1452,7 +1499,12 @@ label archery_route_overa_platonic:
 
 label archery_route_overa_romance:
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Elio Epilogue/Romantic/Elio_Own_Epilogue_Romantic_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + first_file.rsplit('_', 1)[0] + "_"
 
     "He turns away from me, mulling something over. When he turns back to me, the look in his eyes sends a chill down my spine."
 
@@ -1491,7 +1543,12 @@ label archery_route_overa_romance:
 
 label archery_route_overa_romance_accept:
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Elio Epilogue/Romantic/Acceptance/Elio_Own_Epilogue_Romantic_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + first_file.rsplit('_', 1)[0] + "_"
 
     vl alexis_vl_prefix 11
     a "Then I’ll stick around. Your corner’s pretty damn cozy anyway."
@@ -1546,7 +1603,12 @@ label archery_route_overa_romance_accept:
 
 label archery_route_overa_romance_reject:
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Elio Route/Elio Epilogue/Romantic/Rejection/Elio_Own_Epilogue_Romantic_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + player_voice_prefix + "_Elio_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Elio", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Elio/Epilogue/" + first_file.rsplit('_', 1)[0] + "_"
 
     vl alexis_vl_prefix 16
     a "I’m on your side, but not in the way you think."

@@ -1,7 +1,5 @@
-﻿#notes 
-#in lit club exalt - choice depending on whether name alexis chosen or not 
-#fix once coded that in the beginning 
-#in no club elvera or verabis branch 
+﻿init python:
+    import os
 
 define a = Character(
     "[temp_name]",
