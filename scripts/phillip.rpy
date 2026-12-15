@@ -1,6 +1,11 @@
 label phillip_jinus(month, date):
     $ phillip_vl_prefix = "audio/voices/Supporting-Extra/Phillip/Own Route/Month 1/Phillip_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 1/" + player_voice_prefix + "_Phillip_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 1/" + player_voice_prefix + "_Phillip_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Phillip", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 20)
     scene bg maincastle with fade
@@ -106,7 +111,12 @@ label phillip_jinus(month, date):
 
 label phillip_vanus(month, date):
     $ phillip_vl_prefix = "audio/voices/Supporting-Extra/Phillip/Own Route/Month 3/Phillip_Month3_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 3/" + player_voice_prefix + "_Phillip_Month3_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 3/" + player_voice_prefix + "_Phillip_Month3_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Phillip", "Month 3")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Vanus", 7)
     scene bg mainstreet_afternoon with fade
@@ -258,8 +268,12 @@ label route_branch_point2:
 label phillip_neralt(month, date):
     $ goude_vl_prefix = "audio/voices/Supporting-Extra/Isaiah/Phillip/Month 5/Isaiah_Phillip_Month5_"
     $ phillip_vl_prefix = "audio/voices/Supporting-Extra/Phillip/Own Route/Month 5/Phillip_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 5/" + player_voice_prefix + "_Phillip_Month5_"
-
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 5/" + player_voice_prefix + "_Phillip_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Phillip", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 10)
     scene bg dorm_common_noon with fade
@@ -438,7 +452,12 @@ label route_branch_point3:
 label phillip_elvera(month, date):
     $ goude_vl_prefix = "audio/voices/Supporting-Extra/Isaiah/Phillip/Month 7/Isaiah_Phillip_Month7_"
     $ phillip_vl_prefix = "audio/voices/Supporting-Extra/Phillip/Own Route/Month 7/Phillip_Month7_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 7/" + player_voice_prefix + "_Phillip_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Month 7/" + player_voice_prefix + "_Phillip_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Phillip", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Elvera", 12)
     scene wilson_salon_afternoon with fade
@@ -609,7 +628,12 @@ label route_branch_point5:
 
 label phillip_overa(month, date):
     $ phillip_vl_prefix = "audio/voices/Supporting-Extra/Phillip/Own Route/Epilogue/Phillip_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Epilogue/" + player_voice_prefix + "_Phillip_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Phillip/Epilogue/" + player_voice_prefix + "_Phillip_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Phillip", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 19)
     scene bg mainstreet_afternoon with fade
