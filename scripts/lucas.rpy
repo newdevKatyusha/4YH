@@ -1,7 +1,12 @@
 label literature_route_jinus(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 1/Lucas_M1_"
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Lucas/Month 1/Val_Lucas_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 1/" + player_voice_prefix + "_Lucas_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 1/" + player_voice_prefix + "_Lucas_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 8)
     scene bg classroom_lit_afternoon with fade 
@@ -118,7 +123,12 @@ label literature_route_jinus(month, date):
 label literature_route_dallinus(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 2/Lucas_M2_"
     $ goude_vl_prefix = "audio/voices/Supporting-Extra/Isaiah/Lucas/Month 2/Isaiah_Lucas_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 2/" + player_voice_prefix + "_Lucas_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 2/" + player_voice_prefix + "_Lucas_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 17)
     scene bg wilson_salon_afternoon with fade
@@ -273,7 +283,12 @@ label literature_route_dallinus(month, date):
 
 label literature_route_vanus(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 3/Lucas_M3_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 3/" + player_voice_prefix + "_Lucas_Month3_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 3/" + player_voice_prefix + "_Lucas_Month3_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 3")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Vanus", 17)
     scene bg weaver_library_night with fade
@@ -414,7 +429,12 @@ label literature_route_dyalt(month, date):
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Lucas/Month 4/Val_Lucas_Month4_"
     $ clubregular1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Regular 1/Lucas Month 4/ClubRegular1_Lucas_Month4_"
     $ clubmember2_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Member 2/Lucas Month 4/ClubMember2_Lucas_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 4/" + player_voice_prefix + "_Lucas_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 4/" + player_voice_prefix + "_Lucas_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 25)
     scene bg classroom_lit_afternoon with fade
@@ -484,7 +504,12 @@ label literature_route_dyalt(month, date):
 label literature_route_neralt(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 5/Lucas_M5_"
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Lucas/Month 5/Val_Lucas_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 5/" + player_voice_prefix + "_Lucas_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 5/" + player_voice_prefix + "_Lucas_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Neralt", 15)
     scene bg classroom_lit_afternoon with fade
@@ -727,7 +752,12 @@ label literature_route_exalt(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 6/Lucas_M6_"
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Lucas/Month 6/Val_Lucas_Month6_"
     $ goude_vl_prefix = "audio/voices/Supporting-Extra/Isaiah/Lucas/Month 6/Isaiah_Lucas_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 6/" + player_voice_prefix + "_Lucas_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 6/" + player_voice_prefix + "_Lucas_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 26)
     scene bg classroom_lit_afternoon with fade
@@ -1005,7 +1035,12 @@ label literature_route_exalt(month, date):
 label literature_route_elvera(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 7/Lucas_M7_"
     $ hugo_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Hugo/Hugo_Lucas_Month7_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 7/" + player_voice_prefix + "_Lucas_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 7/" + player_voice_prefix + "_Lucas_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Elvera", 24)
     scene bg classroom_lit_afternoon with fade
@@ -1181,7 +1216,12 @@ label literature_route_verabris(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 8/Lucas_M8_"
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Lucas/Month 8/Val_Lucas_Month8_"
     $ clubregular2_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Regular 2/Lucas Month 8/ClubRegular2_Lucas_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 8/" + player_voice_prefix + "_Lucas_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Month 8/" + player_voice_prefix + "_Lucas_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 7)
     scene bg classroom_lit_afternoon with fade
@@ -1335,7 +1375,12 @@ label literature_route_verabris(month, date):
 
 label literature_route_overa(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Own Route/Month 8/Lucas_M9_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Epilogue/" + player_voice_prefix + "_Lucas_Epilogue"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Lucas/Epilogue/" + player_voice_prefix + "_Lucas_Epilogue"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Lucas", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 22)
     play music lucasTheme fadein 1.0
