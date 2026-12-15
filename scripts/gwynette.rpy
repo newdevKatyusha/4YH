@@ -1,6 +1,11 @@
 label music_route_jinus(month, date):
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Own/Month 1/Gwynette_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 1/" + player_voice_prefix + "_Gwynette_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 1/" + player_voice_prefix + "_Gwynette_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Gwynette", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 26)
     scene bg music_hall_noon with fade
@@ -138,7 +143,12 @@ label music_route_jinus(month, date):
 
 label music_route_dallinus(month, date):
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Own/Month 2/Gwynette_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 2/" + player_voice_prefix + "_Gwynette_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 2/" + player_voice_prefix + "_Gwynette_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Gwynette", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 5)
     scene bg mainstreet_afternoon with fade
@@ -368,7 +378,12 @@ label music_route_dallinus(month, date):
 
 label music_route_dyalt(month, date):
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Own/Month 4/Gwynette_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 4/" + player_voice_prefix + "_Gwynette_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 4/" + player_voice_prefix + "_Gwynette_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Gwynette", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 6)
     scene bg mainstreet_noon with fade
@@ -556,7 +571,12 @@ label music_route_dyalt(month, date):
 label music_route_neralt(month, date):
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Own/Month 5/Gwynette_Month5_"
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Gwynette/Month 5/Ylva_Gwynette_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 5/" + player_voice_prefix + "_Gwynette_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 5/" + player_voice_prefix + "_Gwynette_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Gwynette", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 25)
     scene bg chapel_night with fade
@@ -750,7 +770,12 @@ label music_route_exalt(month, date):
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Own/Month 6/Gwynette_Month6_"
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Gwynette_Month6/Vincent_Gwynette_Month6_"
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Gwynette/Month 6/Ylva_Gwynette_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 6/" + player_voice_prefix + "_Gwynette_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 6/" + player_voice_prefix + "_Gwynette_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Gwynette", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 22)
     scene bg chapel_day with fade
@@ -1008,7 +1033,12 @@ label music_route_exalt(month, date):
 
 label music_route_verabris(month, date):
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Own/Month 8/Gwynette_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 7/" + player_voice_prefix + "_Gwynette_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 7/" + player_voice_prefix + "_Gwynette_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Gwynette", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 22)
     scene bg mainstreet_noon with fade
@@ -1120,7 +1150,12 @@ label music_route_verabris(month, date):
 
 label music_route_overa(month, date):
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Own/Epilogue/Gwynette_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 9/" + player_voice_prefix + "_Gwynette_Month9_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Gwynette/Month 9/" + player_voice_prefix + "_Gwynette_Month9_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Gwynette", "Month 9")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 21)
     scene bg music_hall_afternoon with fade
