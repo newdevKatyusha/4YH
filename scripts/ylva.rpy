@@ -1,6 +1,11 @@
 label swordplay_route_jinus(month, date):
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Month 1/Ylva_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 1/" + player_voice_prefix + "_Ylva_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 1/" + player_voice_prefix + "_Ylva_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Ylva", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 27)
     scene bg wright_gymnasium_afternoon with fade
@@ -168,7 +173,12 @@ label swordplay_route_jinus(month, date):
 label swordplay_route_dallinus(month, date):
     $ goude_vl_prefix = "audio/voices/Supporting-Extra/Isaiah/Ylva/Month 2/Isaiah_Ylva_Month2 - _"
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Month 2/Ylva_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 2/" + player_voice_prefix + "_Ylva_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 2/" + player_voice_prefix + "_Ylva_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Ylva", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 9)
     scene bg wright_gymnasium_afternoon with fade
@@ -371,7 +381,12 @@ label swordplay_route_dallinus(month, date):
 
 label swordplay_route_dyalt(month, date):
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Month 4/Ylva_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 4/" + player_voice_prefix + "_Ylva_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 4/" + player_voice_prefix + "_Ylva_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Ylva", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 9)
     scene bg wright_gymnasium_afternoon with fade
@@ -541,7 +556,12 @@ label swordplay_route_dyalt(month, date):
 
 label swordplay_route_neralt(month, date):
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Month 5/Ylva_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 5/" + player_voice_prefix + "_Ylva_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 5/" + player_voice_prefix + "_Ylva_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Ylva", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 26)
     scene bg student_councilroom_afternoon with fade
@@ -745,7 +765,12 @@ label swordplay_route_neralt(month, date):
     
 label swordplay_route_exalt(month, date):
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Month 6/Ylva_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 6/" + player_voice_prefix + "_Ylva_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 6/" + player_voice_prefix + "_Ylva_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Ylva", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 21)
     scene bg weaver_library_afternoon with fade
@@ -926,7 +951,12 @@ label swordplay_route_exalt(month, date):
 label swordplay_route_verabris(month, date):
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Month 8/Ylva_Month8_"
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Ylva_s Route/Month 8/Gwynette_Ylva_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 8/" + player_voice_prefix + "_Ylva_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 8/" + player_voice_prefix + "_Ylva_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Ylva", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 18)
     scene bg wright_gymnasium_afternoon with fade
@@ -1095,7 +1125,12 @@ label swordplay_route_overa(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Ylva_Epilogue/Vincent_Ylva_Epilogue_"
     $ ylva_vl_prefix = "audio/voices/Friends/Ylva/Epilogue/Ylva_Epilogue_"
     $ said_vl_prefix = "audio/voices/Friends/Said/Said Ylva Epilogue/Said_Ylva_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 9/" + player_voice_prefix + "_Ylva_Month9_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Ylva/Month 9/" + player_voice_prefix + "_Ylva_Month9_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Ylva", "Month 9")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 19)
     scene bg confession_tree_night with fade
