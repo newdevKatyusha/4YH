@@ -1,7 +1,12 @@
 label art_route_jinus(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Month1/Vincent_Month1_"
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Vince_s Route/Month 1/Gwynette_Vince_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 1/" + player_voice_prefix + "_Vince_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 1/" + player_voice_prefix + "_Vince_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Vince", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 27)
     scene bg art_room_noon with fade
@@ -211,7 +216,12 @@ label art_route_jinus(month, date):
 label art_route_dallinus(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Month2/Vincent_Month2_"
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Vince_s Route/Month 2/Gwynette_Vince_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 2/" + player_voice_prefix + "_Vince_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 2/" + player_voice_prefix + "_Vince_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Vince", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 6)
     scene bg art_room_noon with fade
@@ -414,7 +424,12 @@ label art_route_dallinus(month, date):
 
 label art_route_dyalt(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Month4/Vincent_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 4/" + player_voice_prefix + "_Vince_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 4/" + player_voice_prefix + "_Vince_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Vince", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 13)
     scene bg mainstreet_noon with fade
@@ -631,7 +646,12 @@ label art_route_dyalt(month, date):
 
 label art_route_neralt(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Month5/Vincent_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 5/" + player_voice_prefix + "_Vince_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 5/" + player_voice_prefix + "_Vince_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Vince", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Neralt", 25)
     scene bg art_room_noon with fade
@@ -841,7 +861,12 @@ label art_route_neralt(month, date):
 label art_route_exalt(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Month6/Vincent_Month6_"
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Vince_s Route/Month 6/Gwynette_Vince_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 6/" + player_voice_prefix + "_Vince_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 6/" + player_voice_prefix + "_Vince_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Vince", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 22)
     scene bg dorm_common_morning with fade
@@ -1118,7 +1143,12 @@ label art_route_exalt(month, date):
 
 label art_route_verabris(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Month8/Vincent_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 8/" + player_voice_prefix + "_Vince_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 8/" + player_voice_prefix + "_Vince_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Vince", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 20)
     scene bg confession_tree_noon with fade
@@ -1302,7 +1332,12 @@ label art_route_verabris(month, date):
 label art_route_overa(month, date):
     $ vince_vl_prefix = "audio/voices/Friends/Vince/Vincent_Epilogue/Vincent_Epilogue_"
     $ gwynette_vl_prefix = "audio/voices/Friends/Gwynette/Vince_s Route/Epilogue/Gwynette_Vince_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 9/" + player_voice_prefix + "_Vince_Month9_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Vince/Month 9/" + player_voice_prefix + "_Vince_Month9_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Vince", "Month 9")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 21)
     scene bg art_room_noon with fade
