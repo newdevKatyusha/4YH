@@ -1,6 +1,11 @@
 label enseki_route_jinus(month, date):
     $ said_vl_prefix = "audio/voices/Friends/Said/Said 1/Said_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 1/" + player_voice_prefix + "_Said_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 1/" + player_voice_prefix + "_Said_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Said", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 23)
     scene bg dorm_common_noon with fade
@@ -172,7 +177,12 @@ label enseki_route_jinus(month, date):
 
 label enseki_route_dallinus(month, date):
     $ said_vl_prefix = "audio/voices/Friends/Said/Said 2/Said_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 2/" + player_voice_prefix + "_Said_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 2/" + player_voice_prefix + "_Said_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Said", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 12)
     scene bg wright_gymnasium_afternoon with fade
@@ -332,7 +342,12 @@ label enseki_route_dallinus(month, date):
 label enseki_route_dyalt(month, date):
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Said/Val_Said Route_Month 4_SkySantacruz - _"
     $ said_vl_prefix = "audio/voices/Friends/Said/Said 4/Said_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 4/" + player_voice_prefix + "_Said_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 4/" + player_voice_prefix + "_Said_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Said", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 5)
     scene bg wright_gymnasium_afternoon with fade
@@ -471,7 +486,12 @@ label enseki_route_dyalt(month, date):
 
 label enseki_route_neralt(month, date):
     $ said_vl_prefix = "audio/voices/Friends/Said/Said 5/Said_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 5/" + player_voice_prefix + "_Said_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 5/" + player_voice_prefix + "_Said_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Said", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 21)
     scene bg wright_gymnasium_afternoon with fade
@@ -759,7 +779,12 @@ label enseki_route_exalt(month, date):
     
 label enseki_route_exalt2(month, date):
     $ said_vl_prefix = "audio/voices/Friends/Said/Said 6/Said_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 6/" + player_voice_prefix + "_Said_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 6/" + player_voice_prefix + "_Said_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Said", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 24)
 
@@ -994,7 +1019,12 @@ label enseki_route_exalt2(month, date):
 
 label enseki_route_verabris(month, date):
     $ said_vl_prefix = "audio/voices/Friends/Said/Said 8/Said_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 8/" + player_voice_prefix + "_Said_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 8/" + player_voice_prefix + "_Said_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Said", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 16)
     scene bg dorm_common_morning with fade
@@ -1083,7 +1113,12 @@ label enseki_route_verabris(month, date):
 
 label enseki_route_overa(month, date):
     $ said_vl_prefix = "audio/voices/Friends/Said/Said Epilogue/Said_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 9/" + player_voice_prefix + "_Said_Month9_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Said/Month 9/" + player_voice_prefix + "_Said_Month9_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Said", "Month 9")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 20)
     scene bg maincastle with fade
