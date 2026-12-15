@@ -1,6 +1,11 @@
 label no_clubs_route_jinus(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Sue/Reina_Sue_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 1/" + player_voice_prefix + "_Sue_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 1/" + player_voice_prefix + "_Sue_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 19)
     scene bg student_councilroom_afternoon with fade
@@ -154,7 +159,12 @@ label no_clubs_route_jinus(month, date):
 label no_clubs_route_dallinus(month, date): 
     $ student1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Student 1/Student1_Sue_Month2_"
     $ student2_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Student 2/Student2_Sue_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 2/" + player_voice_prefix + "_Sue_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 2/" + player_voice_prefix + "_Sue_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 18)
     scene bg wilson_salon_afternoon with fade
@@ -362,7 +372,12 @@ label no_clubs_route_dallinus(month, date):
     call student_council_dallinus("Dallinus", 18) from _call_student_council_dallinus_5
 
 label no_clubs_route_vanus(month, date):
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 3/" + player_voice_prefix + "_Sue_Month3_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 3/" + player_voice_prefix + "_Sue_Month3_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 3")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Vanus", 23)
     scene bg weaver_library_afternoon with fade
@@ -525,7 +540,12 @@ label no_clubs_route_vanus(month, date):
 
 label no_clubs_route_dyalt(month, date):
     $ goude_vl_prefix = "audio/voices/Supporting-Extra/Isaiah/Sue/Isaiah_Sue_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 4/" + player_voice_prefix + "_Sue_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 4/" + player_voice_prefix + "_Sue_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 24)
     scene bg student_councilroom_noon with fade
@@ -693,7 +713,12 @@ label no_clubs_route_dyalt(month, date):
 
 label no_clubs_route_neralt(month, date):
     $ phillip_vl_prefix = "audio/voices/Supporting-Extra/Phillip/Sue/Phillip_Sue_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 5/" + player_voice_prefix + "_Sue_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 5/" + player_voice_prefix + "_Sue_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Neralt", 11)
     scene bg wilson_salon_afternoon with fade
@@ -888,7 +913,12 @@ label no_clubs_route_neralt(month, date):
     #jump student_council_exalt
 
 label no_clubs_route_exalt(month, date):
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 6/" + player_voice_prefix + "_Sue_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 6/" + player_voice_prefix + "_Sue_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Exalt", 29)
     scene bg mainstreet_night with fade
@@ -1039,7 +1069,12 @@ label no_clubs_route_exalt(month, date):
 label no_clubs_route_elvera(month, date):
     #this is sad so maybe add special music for sunofes ? alexis cries so 
     $ sterling_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Sterling/Sterling_Sue_Month7_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 7/" + player_voice_prefix + "_Sue_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 7/" + player_voice_prefix + "_Sue_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Elvera", 27)
     scene bg mainstreet_night with fade
@@ -1235,7 +1270,12 @@ label no_clubs_route_elvera(month, date):
     call no_clubs_route_verabris("Elvera", 27) from _call_no_clubs_route_verabris
 
 label no_clubs_route_verabris(month, date):
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 8/" + player_voice_prefix + "_Sue_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Month 8/" + player_voice_prefix + "_Sue_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 3)
     scene bg student_councilroom_afternoon with fade
@@ -1358,7 +1398,12 @@ label no_clubs_route_verabris(month, date):
     #jump student_council_verabis
 
 label no_clubs_route_overa(month, date):
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Epilogue/" + player_voice_prefix + "_Sue_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Sue/Epilogue/" + player_voice_prefix + "_Sue_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Sue", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 23)
     scene bg student_councilroom_afternoon with fade
