@@ -1,7 +1,12 @@
 label home_ec_route_jinus(month, date):
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 1/Naomi_Month1_"
     $ clubmember1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Member 1/Naomi Month 1/ClubMember1_Naomi_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 1/" + player_voice_prefix + "_Naomi_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 1/" + player_voice_prefix + "_Naomi_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 6)
     scene bg home_ec_room_door_afternoon with fade
@@ -202,7 +207,12 @@ label home_ec_route_dallinus(month, date):
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Naomi/Lucas_Naomi_M2_"
     $ clubmember1_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Member 1/Naomi Month 2/ClubMember1_Naomi_Month2_"
     $ clubmember2_vl_prefix = "audio/voices/Supporting-Extra/Extra Voices/Club Member 2/Naomi Month 2/ClubMember2_Naomi_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 2/" + player_voice_prefix + "_Naomi_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 2/" + player_voice_prefix + "_Naomi_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Dallinus", 16)
     scene bg home_ec_room_door_noon with fade
@@ -445,7 +455,12 @@ label home_ec_route_dallinus(month, date):
 
 label home_ec_route_vanus(month, date):
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 3/Naomi_Month3_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 3/" + player_voice_prefix + "_Naomi_Month3_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 3/" + player_voice_prefix + "_Naomi_Month3_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 3")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Vanus", 12)
     scene bg home_ec_room_door_night with fade
@@ -595,7 +610,12 @@ label home_ec_route_vanus(month, date):
 
 label home_ec_route_dyalt(month, date):
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 4/Naomi_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 4/" + player_voice_prefix + "_Naomi_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 4/" + player_voice_prefix + "_Naomi_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 23)
     scene bg home_ec_room_door_afternoon with fade
@@ -749,7 +769,12 @@ label home_ec_route_dyalt(month, date):
 
 label home_ec_route_dyalt2:
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 4/Naomi_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 4/" + player_voice_prefix + "_Naomi_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 4/" + player_voice_prefix + "_Naomi_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar("Dyalt", 23, "Dyalt", 30)
     scene bg home_ec_room_door_afternoon with fade
@@ -817,7 +842,12 @@ label home_ec_route_dyalt2:
 label home_ec_route_neralt(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Naomi/Reina_Naomi_Month5_"
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 5/Naomi_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 5/" + player_voice_prefix + "_Naomi_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 5/" + player_voice_prefix + "_Naomi_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 13)
     scene bg home_ec_room_stove_afternoon with fade 
@@ -1063,7 +1093,12 @@ label home_ec_route_neralt(month, date):
 label home_ec_route_exalt(month, date):
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 6/Naomi_Month6_"
     $ lucas_vl_prefix = "audio/voices/Love Interests/Lucas/Naomi/Lucas_Naomi_M6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 6/" + player_voice_prefix + "_Naomi_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 6/" + player_voice_prefix + "_Naomi_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 24)
     scene bg home_ec_room_door_afternoon with fade
@@ -1210,7 +1245,12 @@ label home_ec_route_exalt(month, date):
 
 label home_ec_route_elvera(month, date):
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 7/Naomi_Month7_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 7/" + player_voice_prefix + "_Naomi_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 7/" + player_voice_prefix + "_Naomi_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Elvera", 19)
     scene bg home_ec_room_door_night with fade
@@ -1349,7 +1389,12 @@ label home_ec_route_elvera(month, date):
 
 label home_ec_route_verabris(month, date):
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Month 8/Naomi_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 8/" + player_voice_prefix + "_Naomi_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 8/" + player_voice_prefix + "_Naomi_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 14)
     scene bg wright_field_afternoon with fade
@@ -1601,7 +1646,12 @@ label home_ec_route_verabris(month, date):
 
 label home_ec_route_overa(month, date):
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Epilogue/Confession/Naomi_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Epilogue/" + player_voice_prefix + "_Naomi_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Epilogue/" + player_voice_prefix + "_Naomi_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 22)
     scene bg wright_field_afternoon with fade
@@ -1689,7 +1739,12 @@ label home_ec_route_overa_choice:
 
 label home_ec_route_overa_romance_accept: 
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Epilogue/Confession/Accepted/Naomi_Epilogue_Accepted_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 1/" + player_voice_prefix + "_Naomi_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 1/" + player_voice_prefix + "_Naomi_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     show naomi neutral
     
@@ -1742,7 +1797,12 @@ label home_ec_route_overa_romance_accept:
 
 label home_ec_route_overa_romance_reject:
     $ naomi_vl_prefix = "audio/voices/Love Interests/Naomi/Own Route/Epilogue/Confession/Rejected/Naomi_Epilogue_Rejected_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 1/" + player_voice_prefix + "_Naomi_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Naomi/Month 1/" + player_voice_prefix + "_Naomi_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Naomi", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     show naomi neutral
 
