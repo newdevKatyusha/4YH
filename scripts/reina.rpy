@@ -1,6 +1,11 @@
 label disciplinary_route_jinus(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 1/Reina_Month1_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Month1_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Month1_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 1")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Jinus", 5)
     scene bg mainstreet_afternoon with fade
@@ -221,7 +226,12 @@ label disciplinary_route_jinus(month, date):
 
 label disciplinary_route_dallinus(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 2/Reina_Month2_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 2/" + player_voice_prefix + "_Reina_Month2_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 2/" + player_voice_prefix + "_Reina_Month2_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 2")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dallinus", 19)
     scene bg classroom_anime_afternoon with fade
@@ -415,7 +425,12 @@ label disciplinary_route_dallinus(month, date):
 label disciplinary_route_vanus(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 3/Reina_Month3_"
     $ val_vl_prefix = "audio/voices/Supporting-Extra/Val/Reina/Val_Reina_Month3_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 3/" + player_voice_prefix + "_Reina_Month3_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 3/" + player_voice_prefix + "_Reina_Month3_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 3")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     call screen calendar(month, date, "Vanus", 22)
     scene bg mainstreet_afternoon with fade
@@ -596,7 +611,12 @@ label disciplinary_route_vanus(month, date):
 
 label disciplinary_route_dyalt(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 4/Reina_Month4_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 4/" + player_voice_prefix + "_Reina_Month4_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 4/" + player_voice_prefix + "_Reina_Month4_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 4")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Dyalt", 21)
     scene bg mainstreet_night with fade
@@ -844,7 +864,12 @@ label disciplinary_route_dyalt(month, date):
 
 label disciplinary_route_neralt(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 5/Reina_Month5_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 5/" + player_voice_prefix + "_Reina_Month5_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 5/" + player_voice_prefix + "_Reina_Month5_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 5")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Neralt", 10)
     scene bg student_councilroom_afternoon with fade 
@@ -1064,7 +1089,12 @@ label disciplinary_route_neralt(month, date):
 label disciplinary_route_exalt(month, date):
     $ elio_vl_prefix = "audio/voices/Love Interests/Elio/Reinas Route/Reina/Elio_Reina_Month6_"
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 6/Reina_Month6_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 6/" + player_voice_prefix + "_Reina_Month6_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 6/" + player_voice_prefix + "_Reina_Month6_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 6")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Exalt", 26)
     scene bg wright_field_afternoon with fade
@@ -1268,7 +1298,12 @@ label disciplinary_route_exalt(month, date):
 label disciplinary_route_elvera(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 7/Reina_Month7_"
     $ sue_vl_prefix = "audio/voices/Love Interests/Sue/Reina/SueDaengQan_Reina/SueDaengQan_Reina_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 7/" + player_voice_prefix + "_Reina_Month7_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 7/" + player_voice_prefix + "_Reina_Month7_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 7")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Elvera", 14)
     scene bg mainstreet_afternoon with fade
@@ -1549,7 +1584,12 @@ label disciplinary_route_elvera(month, date):
 
 label disciplinary_route_verabris(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Month 8/Reina_Month8_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 8/" + player_voice_prefix + "_Reina_Month8_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 8/" + player_voice_prefix + "_Reina_Month8_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Month 8")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Verabris", 8)
     scene bg dorm_common_noon with fade
@@ -1716,7 +1756,12 @@ label disciplinary_route_verabris(month, date):
 
 label disciplinary_route_overa(month, date):
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Epilogue/Reina_Epilogue_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Epilogue/" + player_voice_prefix + "_Reina_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Epilogue/" + player_voice_prefix + "_Reina_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     call screen calendar(month, date, "Overa", 19)
     scene bg student_councilroom_afternoon with fade
@@ -1795,7 +1840,12 @@ label disciplinary_route_overa_choice:
 
 label disciplinary_route_overa_romance:
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Epilogue/"+ player_gender + " MC/Reina_Epilogue_Fem_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     show reina happy 
     "I unwrap the box, revealing a stunning black opal necklace. The pendant is carved in the shape of a wolf's head."
@@ -1861,7 +1911,12 @@ label disciplinary_route_overa_romance:
 label disciplinary_route_overa_romance_accept:
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Epilogue/"+ player_gender + " MC/Accepted/Reina_Epilogue_FemAccept_"
     $ sue_vl_prefix = "audio/voices/Love Interests/Sue/Reina/SueDaengQan_Reina/SueDaengQan_Reina_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     show reina flustered 
     a "How could I not?"
@@ -1917,7 +1972,12 @@ label disciplinary_route_overa_romance_accept:
 label disciplinary_route_overa_romance_reject: 
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Epilogue/"+ player_gender + " MC/Rejected/Reina_Epilogue_FemReject_"
     $ sue_vl_prefix = "audio/voices/Love Interests/Sue/Reina/SueDaengQan_Reina/SueDaengQan_Reina_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
 
     show reina neutral 
     a "I do care for you… as a friend."
@@ -1990,7 +2050,12 @@ label disciplinary_route_overa_romance_reject:
 
 label disciplinary_route_overa_platonic:
     $ reina_vl_prefix = "audio/voices/Love Interests/Reina/Own Route/Epilogue/"+ player_gender + " MC/Reina_Epilogue_Masc_"
-    $ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    #$ alexis_vl_prefix = "audio/voices/Alexis/" + player_voice + "/Reina/Month 1/" + player_voice_prefix + "_Reina_Epilogue_"
+    $ alexis_vl_prefix = ""
+    python:
+        path = os.path.join(config.gamedir, "audio", "voices", "Alexis", player_voice, "Reina", "Epilogue")
+        first_file = os.listdir(path)[0]
+        alexis_vl_prefix = path + "/" + first_file.rsplit('_', 1)[0] + "_"
     
     show reina happy 
     "She nods. I unwrap the box, revealing a stunning black wolf, carved from obsidian."
